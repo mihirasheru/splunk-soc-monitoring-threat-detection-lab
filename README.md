@@ -96,7 +96,7 @@ The activity demonstrated a potential password-spraying pattern and subsequent a
 
 ### Authentication Event Investigation
 
-![Authentication Events](Screenshots/21.png)
+![Authentication Events](Screenshots/23.png)
 
 ## Documentation
 
