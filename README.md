@@ -108,4 +108,4 @@ The detailed lab guide contains the setup instructions, commands, SPL queries, e
 
 Completed the core log ingestion, Windows authentication investigation, brute-force detection, and password-spraying lab activities.
 
-Further detections and SOC investigation capabilities can be added as the lab progresses.
+Further detections and SOC investigation capabilities will be added as the lab progresses.
